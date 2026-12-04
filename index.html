@@ -224,7 +224,7 @@
   /* ---- Featured plan card (top, most prominent) ---- */
   .featured{
     display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;
-    padding:32px 34px;border-radius:20px;margin-bottom:44px;
+    padding:32px 34px;border-radius:20px;margin-top:44px;
     border:1px solid rgba(242,178,58,.65);
     background:
       linear-gradient(120deg, rgba(236,122,28,.30), rgba(242,178,58,.14) 45%, var(--glass-bg) 80%);
@@ -338,18 +338,6 @@
 
 <main class="section wrap">
 
-  <!-- Featured: integration improvement plan (top, most prominent) -->
-  <a class="card featured" href="https://atomnet18-lang.github.io/Dashboard-GRC-Improve-Planing/" target="_blank" rel="noopener">
-    <div>
-      <span class="badge">★ แผนหลัก · GRC Integration</span>
-      <h3>แผนปรับปรุงการบูรณาการด้าน GRC ปี 2569</h3>
-      <p>ติดตามแผนปรับปรุงการบูรณาการการกำกับดูแล ความเสี่ยง และการปฏิบัติตามกฎระเบียบ ของการไฟฟ้านครหลวง ประจำปีงบประมาณ 2569</p>
-    </div>
-    <span class="cta">เปิด Dashboard
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-    </span>
-  </a>
-
   <div class="sec-head">
     <h2>แผนปฏิบัติงาน ของ ฝ่ายบริหารความเสี่ยงองค์กร</h2>
     <span>Governance · Risk · Compliance</span>
@@ -357,25 +345,30 @@
 
   <div class="grid">
 
-    <!-- Risk = core, wide -->
-    <a class="card wide" style="--accent:var(--late)" href="https://atomnet18-lang.github.io/Risk-Dashboard/" target="_blank" rel="noopener">
-      <div class="left">
-        <div class="row">
-          <span class="pillar">Risk</span>
-          <span class="std">ERM</span>
-        </div>
-        <h3>งานบริหารความเสี่ยง</h3>
-        <p>ติดตามความเสี่ยงระดับองค์กร แผนจัดการความเสี่ยง และสถานะการควบคุม — หัวใจของระบบที่เชื่อมโยงทุกด้านเข้าด้วยกัน</p>
+    <a class="card" style="--accent:var(--late)" href="https://atomnet18-lang.github.io/Risk-Dashboard/" target="_blank" rel="noopener">
+      <div class="row">
+        <span class="pillar">Risk</span>
+        <span class="std">ERM</span>
       </div>
-      <div class="right">
-        <div class="meta" style="display:flex;gap:18px;font-size:16px;color:var(--ink-dim)">
-          <div>ขอบเขต<br><b>ทั้งองค์กร</b></div>
-          <div>กรอบ<br><b>COSO ERM</b></div>
-        </div>
-        <span class="go">เปิด Dashboard
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </span>
+      <h3>งานบริหารความเสี่ยง</h3>
+      <p>ติดตามความเสี่ยงระดับองค์กร แผนจัดการความเสี่ยง และสถานะการควบคุม — หัวใจของระบบที่เชื่อมโยงทุกด้านเข้าด้วยกัน</p>
+      <div class="meta"><span>ขอบเขต <b>ทั้งองค์กร</b></span><span>กรอบ <b>COSO ERM</b></span></div>
+      <span class="go">เปิด Dashboard
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </span>
+    </a>
+
+    <a class="card" style="--accent:#9B6BD8" href="https://atomnet18-lang.github.io/BCM-Dashboard/" target="_blank" rel="noopener">
+      <div class="row">
+        <span class="pillar">Business Continuity</span>
+        <span class="std">ISO 22301</span>
       </div>
+      <h3>งานความต่อเนื่องทางธุรกิจ (BCM)</h3>
+      <p>แผนปฏิบัติการ BCMS ปีงบประมาณ 2569 · 11 กิจกรรม · ติดตามความก้าวหน้าสะสมด้วย S-Curve และ Gantt</p>
+      <div class="meta"><span>กิจกรรม <b>12</b></span><span>เป้าหมาย <b>100%</b></span></div>
+      <span class="go">เปิด Dashboard
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </span>
     </a>
 
     <a class="card" style="--accent:var(--gold)" href="https://atomnet18-lang.github.io/cg-dashboard-2569/" target="_blank" rel="noopener">
@@ -402,13 +395,6 @@
       </span>
     </a>
 
-  </div>
-
-  <div class="sec-head" style="margin-top:48px">
-
-
-  <div class="grid">
-
     <a class="card" style="--accent:var(--good)" href="https://atomnet18-lang.github.io/Internal-Control-2026/" target="_blank" rel="noopener">
       <div class="row">
         <span class="pillar">Internal Control</span>
@@ -422,20 +408,20 @@
       </span>
     </a>
 
-    <a class="card" style="--accent:#9B6BD8" href="https://atomnet18-lang.github.io/BCM-Dashboard/" target="_blank" rel="noopener">
-      <div class="row">
-        <span class="pillar">Business Continuity</span>
-        <span class="std">ISO 22301</span>
-      </div>
-      <h3>งานความต่อเนื่องทางธุรกิจ (BCM)</h3>
-      <p>แผนปฏิบัติการ BCMS ปีงบประมาณ 2569 · 11 กิจกรรม · ติดตามความก้าวหน้าสะสมด้วย S-Curve และ Gantt</p>
-      <div class="meta"><span>กิจกรรม <b>12</b></span><span>เป้าหมาย <b>100%</b></span></div>
-      <span class="go">เปิด Dashboard
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-      </span>
-    </a>
-
   </div>
+
+  <!-- Featured: integration improvement plan (top, most prominent) -->
+  <a class="card featured" href="https://atomnet18-lang.github.io/Dashboard-GRC-Improve-Planing/" target="_blank" rel="noopener">
+    <div>
+      <span class="badge">★ แผนหลัก · GRC Integration</span>
+      <h3>แผนปรับปรุงการบูรณาการด้าน GRC ปี 2569</h3>
+      <p>ติดตามแผนปรับปรุงการบูรณาการการกำกับดูแล ความเสี่ยง และการปฏิบัติตามกฎระเบียบ ของการไฟฟ้านครหลวง ประจำปีงบประมาณ 2569</p>
+    </div>
+    <span class="cta">เปิด Dashboard
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </span>
+  </a>
+
 </main>
 
 <footer>
